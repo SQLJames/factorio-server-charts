@@ -1,6 +1,11 @@
 ## Changelog
 
 
+### V2.5.3
+
+#### Non-Breaking Changes
+- The `affinity` and `tolerations` values are now rendered in the deployment (they were in values.yaml, but not used)
+
 ### V2.5.2
 
 #### Non-Breaking Changes
